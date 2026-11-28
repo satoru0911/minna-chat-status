@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<!-- 5分ごとに読み込み直す。DNS を KAGOYA に戻したら、開いたままの人もそのうち元のサイトに戻る -->
+<meta http-equiv="refresh" content="300">
+<title>みんなでチャット｜ただいまサイトにつながりません</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<style>
+  :root {
+    --bg: #faf7f3; --card: #ffffff; --text: #3a2a22; --muted: #7a6558;
+    --accent: #bd5438; --border: #eadfd6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1f1814; --card: #2a211c; --text: #f3e9e1; --muted: #c2ad9f; --accent: #e8886a; --border: #3d312a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px 16px; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+    line-height: 1.8;
+  }
+  main {
+    width: 100%; max-width: 520px; background: var(--card); border: 1px solid var(--border);
+    border-radius: 20px; padding: 32px 24px; text-align: center;
+  }
+  .logo { width: 56px; height: 56px; display: block; margin: 0 auto; }
+  .site { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+  h1 { margin: 4px 0 16px; font-size: 22px; color: var(--accent); }
+  p { margin: 0 0 12px; font-size: 16px; text-align: left; }
+  .site, .note { text-align: center; }
+  .note { margin-top: 20px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <!-- サイト自身のアイコン（static/favicon.svg）をそのまま埋め込む。どの URL で開いても表示されるように -->
+  <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#e8886a"/>
+        <stop offset="100%" stop-color="#bd5438"/>
+      </linearGradient>
+    </defs>
+    <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/>
+    <path d="M20 41 L30 41 L16 51 Z" fill="#faf7f3"/>
+    <rect x="14" y="17" width="36" height="24" rx="10" fill="#faf7f3"/>
+    <circle cx="24" cy="29" r="2.6" fill="#bd5438"/>
+    <circle cx="32" cy="29" r="2.6" fill="#bd5438"/>
+    <circle cx="40" cy="29" r="2.6" fill="#bd5438"/>
+  </svg>
+  <p class="site">みんなでチャット</p>
+  <h1>ただいまサイトにつながりません</h1>
+  <p>サーバーを預けている会社で障害が起きているため、11月28日（土）の午後からサイトにつながらない状態が続いています。</p>
+  <p>復旧しだい、またご利用いただけるようになります。お手数ですが、時間をおいてもう一度アクセスしてください。</p>
+  <p>ご迷惑をおかけして申し訳ありません。</p>
+  <p class="note">このページは5分ごとに自動で読み込み直されます。<br>最終更新：11月28日 20:40</p>
+</main>
+</body>
+</html>
